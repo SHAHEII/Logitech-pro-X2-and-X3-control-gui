@@ -121,6 +121,8 @@ which runs the whole test-suite and evaluates the module.
 Copy the files and the udev rule by hand: you need Python 3 + PySide6, `42-logitech-superstrike.rules` in
 `/etc/udev/rules.d/`, and then run `python3 superstrike-gui.py`. The original CLI-only steps are below.
 
+
+## Thank you for using the app
 ---
 
 ## Original project README (kazehana99k)
